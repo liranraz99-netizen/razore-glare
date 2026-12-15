@@ -12,5 +12,5 @@ User-agent: Google-Extended
 User-agent: Applebot-Extended
 Allow: /
 
-Sitemap: https://liranraz99-netizen.github.io/razore-glare/sitemap.xml
-Sitemap: https://liranraz99-netizen.github.io/razore-glare/image-sitemap.xml
+Sitemap: https://glare-study.com/sitemap.xml
+Sitemap: https://glare-study.com/image-sitemap.xml
